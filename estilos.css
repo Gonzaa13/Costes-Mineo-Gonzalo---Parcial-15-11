@@ -1,0 +1,436 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1e3a52;
+  color: #222;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+header {
+  background: #4a4a4a;
+  color: #fff;
+  padding: 20px 30px;
+  margin: 0;
+  border-bottom: 3px solid #FF8C00;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+header h1 {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #FF8C00;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.nav-btn.active {
+  color: #FF8C00;
+  font-weight: bold;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.moon-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.btn {
+  background: #FFB366;
+  color: #000;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.secondary {
+  background: #FFB366;
+  color: #000;
+  border: none;
+}
+
+.full {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.main-container {
+  flex: 1;
+  padding: 30px 20px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  max-width: 550px;
+  margin: auto;
+  border: 2px solid #FF8C00;
+}
+
+.card h2 {
+  color: #1a1a1a;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #1a1a1a;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.profile {
+  text-align: left;
+}
+
+.profile h2 {
+  color: #1a1a1a;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
+
+.profile-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.info-label {
+  font-weight: bold;
+  color: #1a1a1a;
+  min-width: 100px;
+}
+
+.info-value {
+  background: #FFB366;
+  padding: 5px 10px;
+  color: #000;
+  border: 1px solid #FF8C00;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #FF8C00;
+}
+
+.profile-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.btn-purple {
+  display: inline-block;
+  color: #000;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: none;
+  background: #FFB366;
+}
+
+.photo-preview {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 12px auto 8px auto;
+  border: 3px solid #FF8C00;
+  display: block;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 3px;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #FF8C00;
+  font-size: 1em;
+  background: #fff;
+  color: #000;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn-green {
+  flex: 1;
+  background: #90EE90;
+  color: #000;
+  border: none;
+  padding: 10px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.btn-blue {
+  flex: 1;
+  background: #87CEEB;
+  color: #000;
+  border: none;
+  padding: 10px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.error {
+  color: #d63031;
+  font-size: 0.9em;
+  margin-top: 3px;
+  font-weight: bold;
+}
+
+footer {
+  background: #4a4a4a;
+  padding: 20px 30px;
+  margin-top: 30px;
+  border-top: 3px solid #FF8C00;
+  border-bottom: none;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.footer-logo {
+  flex-shrink: 0;
+}
+
+.uade-logo {
+  height: 40px;
+}
+
+.footer-text {
+  flex: 1;
+  text-align: center;
+  color: #fff;
+  margin: 0;
+}
+
+.footer-github {
+  flex-shrink: 0;
+}
+
+.github-link {
+  display: inline-block;
+}
+
+.github-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.app[data-theme="dark"] {
+  background: #0d1e2e;
+}
+
+.app[data-theme="dark"] body {
+  background: #0d1e2e;
+}
+
+.app[data-theme="dark"] .card {
+  background: #1a1a1a !important;
+  border-color: #FF8C00;
+  color: #fff !important;
+}
+
+.app[data-theme="dark"] .card *:not(button):not(.btn):not(input):not(textarea):not(select):not(.btn-purple):not(.btn-green):not(.btn-blue) {
+  color: #fff !important;
+}
+
+.app[data-theme="dark"] .card h2,
+.app[data-theme="dark"] .card h3,
+.app[data-theme="dark"] .profile h2,
+.app[data-theme="dark"] .info-label,
+.app[data-theme="dark"] .profile h2 {
+  color: #fff !important;
+}
+
+.app[data-theme="dark"] input,
+.app[data-theme="dark"] textarea,
+.app[data-theme="dark"] select {
+  background: #2a2a2a;
+  color: #fff;
+  border-color: #FF8C00;
+}
+
+.app[data-theme="dark"] label {
+  color: #fff;
+}
+
+.app[data-theme="dark"] .info-label {
+  color: #fff;
+}
+
+.app[data-theme="dark"] .info-value {
+  background: #FFB366;
+  color: #000;
+  border-color: #FF8C00;
+}
+
+.app[data-theme="dark"] .error {
+  color: #ff6b6b;
+}
+
+.app[data-theme="dark"] .btn {
+  background: #FFB366;
+  color: #000;
+  border: none;
+}
+
+[data-theme="dark"] .btn:hover {
+  background: #FFA54F;
+  color: #000;
+}
+
+.app[data-theme="dark"] footer {
+  background: #1a1a1a;
+  border-top-color: #FF8C00;
+}
+
+.app[data-theme="dark"] .footer-text {
+  color: #fff;
+}
+
+.app[data-theme="dark"] .uade-logo {
+  filter: brightness(1.2);
+}
+
+@media (max-width: 480px) {
+  
+  header h1 {
+    font-size: 1.8em;
+    padding: 18px 22px;
+    text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.8), 5px 5px 8px rgba(0, 0, 0, 0.5);
+  }
+
+  .nav-btn {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 1em;
+  }
+
+  .card {
+    padding: 20px;
+    max-width: 95%;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-info {
+    width: 100%;
+  }
+
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .photo-preview {
+    width: 130px;
+    height: 130px;
+  }
+
+  input, textarea, select {
+    font-size: 0.95em;
+    padding: 9px;
+  }
+
+  .btn {
+    padding: 10px;
+    font-size: 0.95em;
+  }
+
+}
